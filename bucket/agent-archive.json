@@ -1,12 +1,12 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Local-first archive for AI coding-agent conversations",
   "homepage": "https://archive.opbr.xyz",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/OPBR/agent-archive/releases/download/v0.7.1/agent-archive-0.7.1-windows-x64-portable.zip",
-      "hash": "8d8e49f4f10dbea2e1b375e895a62487779c4ae98600519f9eff89723d1c35cf"
+      "url": "https://github.com/OPBR/agent-archive/releases/download/v0.7.2/agent-archive-0.7.2-windows-x64-portable.zip",
+      "hash": "c8ab3533acf15d3f99b89ab4c44b5b811886b5da7b1d56842369b5b0eb95a43b"
     }
   },
   "bin": "aa.exe",
